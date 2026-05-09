@@ -1,3 +1,0 @@
-This folder stores QR code test images.
-Run command:
-python src/tanweixi_qrcode_detect.py
